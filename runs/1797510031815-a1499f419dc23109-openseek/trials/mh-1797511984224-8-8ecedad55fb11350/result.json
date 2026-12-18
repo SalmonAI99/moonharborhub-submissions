@@ -1,0 +1,1 @@
+{"version":1,"id":"mh-1797511984224-8-8ecedad55fb11350","agent":"moonharbor-openseek:0.9.2","task":"mizchi__ts-mbt-334","image":"sha256:1fdbef6c35cc96c6a30c907ffb10d32f51da12e3c76abfa29efaa20db7787314","elapsed_ms":"273944","outcome":{"reason":"finish","steps":44,"score":{"passed":true,"reward":1,"detail":"","tests":{"total":211,"passed":211,"failed":0,"skipped":0}}},"error":""}

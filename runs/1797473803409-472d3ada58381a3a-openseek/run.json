@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "id": "1797473803409-472d3ada58381a3a-openseek",
+  "benchmark": "swe-bench-mbt",
+  "agent": "openseek",
+  "agent_name": "moonharbor-openseek:0.9.2",
+  "agent_version": "0.9.2",
+  "agent_image": "sha256:a3ee02f0db06f05ce255702e61fb90bc4b3101a618dcfd71a65438492c20bf90",
+  "model": "deepseek-flash",
+  "created_ms": 1797473803409,
+  "job": "1797473803409-472d3ada58381a3a",
+  "tasks": [
+    "moonbitlang__async-651",
+    "moonbitlang__async-673",
+    "moonbitlang__async-734",
+    "moonbitlang__async-735",
+    "moonbitlang__async-736"
+  ],
+  "config": {
+    "samples": 1,
+    "steps": 200,
+    "timeout": 3600,
+    "network": false,
+    "inference_only": true,
+    "concurrency": 2,
+    "forward": [
+      "OPENAI_BASE_URL",
+      "OPENAI_API_KEY"
+    ],
+    "dataset": "moonbit-swe-test"
+  },
+  "trajectories": {
+    "dataset": "thomasiloveyousomuch/moonbitlangbench2.0",
+    "revision": "026dba390ce4a6c71f46af267d8c684828e9c88e",
+    "trials": [
+      "mh-1797473803410-0-f7a40dd0611c77c9",
+      "mh-1797473803410-1-69e1f6b2105e505e",
+      "mh-1797473873275-2-4b800e560b517928",
+      "mh-1797474020352-3-e12b738f96bb1630",
+      "mh-1797474036785-4-713cb3d2a705c520"
+    ]
+  }
+}
